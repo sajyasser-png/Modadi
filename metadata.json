@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix P +مداد الرحمن — OpenCode Local Workspace",
+  "description": "Midad opencode.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

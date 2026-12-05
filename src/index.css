@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'SF Arabic', 'Helvetica Neue', Arial, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'SF Arabic', 'Helvetica Neue', Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace;
+  }
+
+  html[data-font-mode='editorial'] {
+    --font-display: 'Cairo', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-body: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  body, button, input, select, textarea {
+    font-family: inherit;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek dual-theme scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 116, 139, 0.35) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.32);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.55);
+}
+
+.glass-panel {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* --- Verified Open-Source Quranic & Mushaf WOFF2 Fonts --- */
+@font-face {
+  font-family: 'UthmanicHafs18';
+  src: url('https://cdn.jsdelivr.net/gh/quran/quran.com-frontend-next@master/public/fonts/quran/hafs/uthmanic_hafs/UthmanicHafs1Ver18.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'me_quran';
+  src: url('https://cdn.jsdelivr.net/gh/quran/quran.com-frontend-next@master/public/fonts/quran/hafs/me_quran/me_quran-2.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IndopakNastaleeq';
+  src: url('https://cdn.jsdelivr.net/gh/quran/quran.com-frontend-next@master/public/fonts/quran/hafs/nastaleeq/indopak/indopak-nastaleeq-waqf-lazim-v4.2.1.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SuraNames';
+  src: url('https://cdn.jsdelivr.net/gh/quran/quran.com-frontend-next@master/public/fonts/quran/surah-names/v1/sura_names.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* --- Standard Tajweed Color System (Accessible Light & Dark Palettes) --- */
+.tajweed-enabled .tj-ghunnah { color: #15803d; }
+.dark .tajweed-enabled .tj-ghunnah { color: #34d399; }
+
+.tajweed-enabled .tj-idgham_ghunnah,
+.tajweed-enabled .tj-idgham_shafawi { color: #0f766e; }
+.dark .tajweed-enabled .tj-idgham_ghunnah,
+.dark .tajweed-enabled .tj-idgham_shafawi { color: #2dd4bf; }
+
+.tajweed-enabled .tj-idgham_wo_ghunnah,
+.tajweed-enabled .tj-idgham_mutajanisayn,
+.tajweed-enabled .tj-idgham_mutaqaribayn { color: #64748b; }
+.dark .tajweed-enabled .tj-idgham_wo_ghunnah,
+.dark .tajweed-enabled .tj-idgham_mutajanisayn,
+.dark .tajweed-enabled .tj-idgham_mutaqaribayn { color: #94a3b8; }
+
+.tajweed-enabled .tj-ikhafa,
+.tajweed-enabled .tj-ikhafa_shafawi { color: #6d28d9; }
+.dark .tajweed-enabled .tj-ikhafa,
+.dark .tajweed-enabled .tj-ikhafa_shafawi { color: #c084fc; }
+
+.tajweed-enabled .tj-iqlab { color: #0369a1; }
+.dark .tajweed-enabled .tj-iqlab { color: #38bdf8; }
+
+.tajweed-enabled .tj-qalaqah { color: #1d4ed8; }
+.dark .tajweed-enabled .tj-qalaqah { color: #60a5fa; }
+
+.tajweed-enabled .tj-madda_normal { color: #b45309; }
+.dark .tajweed-enabled .tj-madda_normal { color: #fbbf24; }
+
+.tajweed-enabled .tj-madda_permissible { color: #ea580c; }
+.dark .tajweed-enabled .tj-madda_permissible { color: #fb923c; }
+
+.tajweed-enabled .tj-madda_obligatory { color: #e11d48; }
+.dark .tajweed-enabled .tj-madda_obligatory { color: #fb7185; }
+
+.tajweed-enabled .tj-madda_necessary { color: #b91c1c; }
+.dark .tajweed-enabled .tj-madda_necessary { color: #f87171; }
+
+.tajweed-enabled .tj-ham_wasl,
+.tajweed-enabled .tj-laam_shamsiyah,
+.tajweed-enabled .tj-slnt { color: #78716c; }
+.dark .tajweed-enabled .tj-ham_wasl,
+.dark .tajweed-enabled .tj-laam_shamsiyah,
+.dark .tajweed-enabled .tj-slnt { color: #64748b; }
+

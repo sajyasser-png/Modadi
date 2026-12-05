@@ -1,0 +1,9 @@
+{
+  "selectedModel": "big-pickle",
+  "agent": "build",
+  "serverUrl": "http://127.0.0.1:4096",
+  "requireToolApproval": true,
+  "enableWebSearch": true,
+  "enableDeepThinking": true,
+  "enableTools": true
+}

@@ -1,0 +1,8 @@
+node_modules
+dev-dist
+.git
+.aistudio
+.midad-shared
+*.log
+.env
+.env.local

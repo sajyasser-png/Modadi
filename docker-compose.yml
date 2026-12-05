@@ -1,0 +1,22 @@
+services:
+  midad-opencode-local:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: midad-opencode-local
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:4096:4096"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOST=0.0.0.0
+      - APP_URL=http://127.0.0.1:3000
+      - OPENCODE_HOST=127.0.0.1
+      - OPENCODE_PORT=4096
+      - OPENCODE_SERVER_URL=http://127.0.0.1:4096
+      - OPENCODE_AUTO_START=true
+      - OPENCODE_DEFAULT_MODEL=${OPENCODE_DEFAULT_MODEL:-big-pickle}
+    volumes:
+      - ./.midad-shared:/app/.midad-shared
+    restart: unless-stopped

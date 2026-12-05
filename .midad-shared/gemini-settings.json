@@ -1,0 +1,10 @@
+{
+  "taskExecutionModel": "gemini-4-hydrogen",
+  "ttsPrimaryModel": "gemini-3.8-flash-tts",
+  "ttsFallbackModel": "gemini-3.8-flash-lite-tts",
+  "ttsVoice": "Kore",
+  "liveChatModel": "gemini-4-live",
+  "liveTranslateModel": "gemini-4-live-translate",
+  "liveChatVoice": "Zephyr",
+  "liveTranslateVoice": "mirror"
+}

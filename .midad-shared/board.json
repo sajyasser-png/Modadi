@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T23:23:00.000Z",
+  "markers": [
+    {
+      "id": "marker-local-runtime",
+      "title": "بيئة الحاوية المحلية",
+      "status": "active",
+      "owner": "System",
+      "note": "المنصة تعمل محلياً على المنفذ 3000 وخادم OpenCode على 127.0.0.1:4096 بدون أي نماذج Gemini."
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-welcome-shared",
+      "author": "مداد الرحمن",
+      "role": "system",
+      "model": "big-pickle",
+      "content": "تم تهيئة المساحة المشتركة المحلية بنجاح. يمكنك مشاركة الملاحظات والمهام ونتائج الأدوات بين محادثة مداد الرحمن وكونسول OpenCode.",
+      "tags": ["local", "opencode"],
+      "createdAt": "2026-12-04T23:23:00.000Z"
+    }
+  ]
+}
